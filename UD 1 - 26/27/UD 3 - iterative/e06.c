@@ -7,20 +7,22 @@
 #include <time.h>
 
 int main(){
-    int y;
-    int rnd;
+    int y; // variabile per il valore input dell'utente
+    int rnd; // variabile per il numero random generato
     int cnt;
+    char junk;
 
-    printf("Inserisci il valore");
+    printf("Quanti valori vuoi inserire?:");
     scanf("%d", &y);
+    junk = getchar();
 
     srand(time(NULL));
 
     cnt = 1;
     while(cnt<=y);
     {
-        rnd=rand()%51;
-        printf("%d\n", &rnd);
+        rnd = 1 + rand()%50; // 1 + (0 ->49) -> 1 -50
+        printf("%d\n", rnd);
         cnt=cnt+1;
     }
     return 0;

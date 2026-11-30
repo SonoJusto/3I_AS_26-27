@@ -24,5 +24,5 @@ int main() {
     float cunsumo_kwh = 0;
     float costo = 0;
 
-    printf("Inserisci lo stato di residenza")
+    printf("Inserisci lo stato di residenza");
 }
